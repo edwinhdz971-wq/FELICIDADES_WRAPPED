@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101010">
+<title>Feliz cumpleaños, Payoo</title>
+<style>
+:root{--green:#1ed760;--pink:#ff4fa3;--purple:#8757ff;--orange:#ff8a35}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#101010;color:#fff;font-family:Arial,Helvetica,sans-serif}
+body{overflow:hidden}
+#app{min-height:100svh;position:relative;isolation:isolate;background:radial-gradient(circle at 12% 16%,#28553b 0,transparent 35%),radial-gradient(circle at 90% 85%,#4a2146 0,transparent 38%),#101010}
+.progress{position:absolute;z-index:5;top:env(safe-area-inset-top,10px);left:12px;right:12px;display:flex;gap:4px;padding-top:8px}
+.progress span{height:4px;flex:1;border-radius:10px;background:#ffffff40;overflow:hidden}
+.progress span b{display:block;height:100%;width:0;background:#fff;transition:width .25s}
+.slide{min-height:100svh;display:none;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:68px 23px 82px;animation:enter .55s ease both;position:relative;overflow:auto}
+.slide.active{display:flex}
+@keyframes enter{from{opacity:0;transform:translateY(18px) scale(.985)}to{opacity:1;transform:none}}
+.kicker{font-size:11px;letter-spacing:.17em;text-transform:uppercase;font-weight:800;color:var(--green);margin:0 0 18px}
+h1{font-size:clamp(34px,10vw,66px);line-height:.96;letter-spacing:-.06em;margin:0 0 16px;font-weight:900;text-wrap:balance}
+p{font-size:17px;line-height:1.45;max-width:34rem;margin:0 auto;color:#f1f1f1}
+.cover h1,.final h1{background:linear-gradient(100deg,#1ed760,#79e8d2,#ff75bd);-webkit-background-clip:text;background-clip:text;color:transparent}
+.photo-card{width:min(100%,390px);margin:22px 0 0;padding:10px 10px 13px;background:#f5f0e8;border-radius:5px;box-shadow:0 18px 60px #0008;transform:rotate(-1.2deg)}
+.photo-card img,.photo-placeholder{display:block;width:100%;height:min(30svh,245px);object-fit:cover;background:linear-gradient(135deg,#315d3e,#8757ff,#ff4fa3)}
+.photo-placeholder{display:grid;place-items:center;color:#fff;font-size:22px;font-weight:900;letter-spacing:.08em;text-align:center}
+.photo-card figcaption{color:#222;font-family:Georgia,serif;font-size:14px;padding-top:10px}
+.hint{position:absolute;bottom:calc(env(safe-area-inset-bottom,0px) + 22px);left:0;right:0;text-align:center;color:#ffffffa8;font-size:11px;letter-spacing:.08em}
+.final{background:radial-gradient(circle at 50% 40%,#315d3e,#251638 50%,#101010 80%)}
+.meta{position:absolute;top:28px;right:24px;font-size:10px;color:#ffffff80;letter-spacing:.1em}
+@media(min-width:700px){#app{max-width:520px;margin:auto;box-shadow:0 0 90px #000}.slide{padding-left:38px;padding-right:38px}}
+@media(max-height:650px){.photo-card{margin-top:12px}.photo-card img,.photo-placeholder{height:22svh}.slide{padding-top:56px;padding-bottom:65px}p{font-size:15px}}
+</style>
+</head>
+<body>
+<main id="app" aria-live="polite">
+<div class="progress" id="progress"></div>
+<div class="meta">PAYOO · BIRTHDAY EDITION</div>
+
+<section class="slide active center cover">
+  <div class="kicker">UNA SORPRESA PARA TI</div>
+  <h1>PAYOO, ESTA EXPERIENCIA ES PARA TI.</h1>
+  <p>Hoy no queríamos felicitarte de cualquier manera. Preparamos algo para que vayas descubriendo, pantalla por pantalla.</p>
+  <figure class="photo-card">
+    <img src="foto-01.jpg" alt="Fotografía 1 para Payoo"
+      onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <div class="photo-placeholder" hidden>COLOCA AQUÍ<br>FOTO 01</div>
+    <figcaption>Portada</figcaption>
+  </figure>
+  <div class="hint">TOCA PARA COMENZAR →</div>
+</section>\n
+<section class="slide center">
+  <div class="kicker">CAPÍTULO 01 · HOY</div>
+  <h1>¡FELIZ CUMPLEAÑOS, PAYOO!</h1>
+  <p>Que este nuevo año de vida llegue con muchas razones para reír, disfrutar y crear recuerdos increíbles.</p>
+  <figure class="photo-card">
+    <img src="foto-02.jpg" alt="Fotografía 2 para Payoo"
+      onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <div class="photo-placeholder" hidden>COLOCA AQUÍ<br>FOTO 02</div>
+    <figcaption>Celebración</figcaption>
+  </figure>
+  <div class="hint">TOCA EN CUALQUIER PARTE PARA CONTINUAR →</div>
+</section>\n
+<section class="slide center">
+  <div class="kicker">CAPÍTULO 02 · LA AMISTAD</div>
+  <h1>HAY AMISTADES QUE SE VUELVEN RECUERDOS.</h1>
+  <p>Y otras que hacen que cada recuerdo tenga algo especial. Gracias por ser parte de tantos momentos.</p>
+  <figure class="photo-card">
+    <img src="foto-03.jpg" alt="Fotografía 3 para Payoo"
+      onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <div class="photo-placeholder" hidden>COLOCA AQUÍ<br>FOTO 03</div>
+    <figcaption>Amistad</figcaption>
+  </figure>
+  <div class="hint">TOCA EN CUALQUIER PARTE PARA CONTINUAR →</div>
+</section>\n
+<section class="slide center">
+  <div class="kicker">CAPÍTULO 03 · RECUERDO #01</div>
+  <h1>UN MOMENTO, MUCHAS HISTORIAS.</h1>
+  <p>Cada foto guarda algo que quizá no se pueda repetir, pero sí recordar con cariño.</p>
+  <figure class="photo-card">
+    <img src="foto-04.jpg" alt="Fotografía 4 para Payoo"
+      onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <div class="photo-placeholder" hidden>COLOCA AQUÍ<br>FOTO 04</div>
+    <figcaption>Fotografía 1</figcaption>
+  </figure>
+  <div class="hint">TOCA EN CUALQUIER PARTE PARA CONTINUAR →</div>
+</section>\n
+<section class="slide center">
+  <div class="kicker">CAPÍTULO 04 · RECUERDOS</div>
+  <h1>LAS BUENAS HISTORIAS NO SE QUEDAN EN UNA SOLA FOTO.</h1>
+  <p>Aquí va otro pedacito de nuestras aventuras. Que nunca falten más momentos así.</p>
+  <figure class="photo-card">
+    <img src="foto-05.jpg" alt="Fotografía 5 para Payoo"
+      onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <div class="photo-placeholder" hidden>COLOCA AQUÍ<br>FOTO 05</div>
+    <figcaption>Fotografía 2</figcaption>
+  </figure>
+  <div class="hint">TOCA EN CUALQUIER PARTE PARA CONTINUAR →</div>
+</section>\n
+<section class="slide center">
+  <div class="kicker">CAPÍTULO 05 · LO QUE SE AGRADECE</div>
+  <h1>GRACIAS POR LAS RISAS.</h1>
+  <p>Por las conversaciones, las ocurrencias y esos momentos sencillos que terminan siendo los mejores.</p>
+  <figure class="photo-card">
+    <img src="foto-06.jpg" alt="Fotografía 6 para Payoo"
+      onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <div class="photo-placeholder" hidden>COLOCA AQUÍ<br>FOTO 06</div>
+    <figcaption>Fotografía 3</figcaption>
+  </figure>
+  <div class="hint">TOCA EN CUALQUIER PARTE PARA CONTINUAR →</div>
+</section>\n
+<section class="slide center">
+  <div class="kicker">CAPÍTULO 06 · MÁS MOMENTOS</div>
+  <h1>ESTO ES SOLO UNA PEQUEÑA PARTE.</h1>
+  <p>Todavía quedan muchas historias por vivir, lugares por conocer y recuerdos por sumar.</p>
+  <figure class="photo-card">
+    <img src="foto-07.jpg" alt="Fotografía 7 para Payoo"
+      onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <div class="photo-placeholder" hidden>COLOCA AQUÍ<br>FOTO 07</div>
+    <figcaption>Fotografía 4</figcaption>
+  </figure>
+  <div class="hint">TOCA EN CUALQUIER PARTE PARA CONTINUAR →</div>
+</section>\n
+<section class="slide center">
+  <div class="kicker">CAPÍTULO 07 · UN DESEO</div>
+  <h1>QUE ESTE AÑO TE SORPRENDA.</h1>
+  <p>Que tengas salud, tranquilidad, oportunidades y personas que te quieran bien. Te mereces cosas bonitas.</p>
+  <figure class="photo-card">
+    <img src="foto-08.jpg" alt="Fotografía 8 para Payoo"
+      onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <div class="photo-placeholder" hidden>COLOCA AQUÍ<br>FOTO 08</div>
+    <figcaption>Fotografía 5</figcaption>
+  </figure>
+  <div class="hint">TOCA EN CUALQUIER PARTE PARA CONTINUAR →</div>
+</section>\n
+<section class="slide center">
+  <div class="kicker">CAPÍTULO 08 · EL ARCHIVO DE RECUERDOS</div>
+  <h1>10 FOTOS. UN MONTÓN DE HISTORIAS.</h1>
+  <p>Mira todo lo que hemos guardado. Y piensa que lo mejor todavía puede estar por venir.</p>
+  <figure class="photo-card">
+    <img src="foto-09.jpg" alt="Fotografía 9 para Payoo"
+      onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <div class="photo-placeholder" hidden>COLOCA AQUÍ<br>FOTO 09</div>
+    <figcaption>Collage de recuerdos</figcaption>
+  </figure>
+  <div class="hint">TOCA EN CUALQUIER PARTE PARA CONTINUAR →</div>
+</section>\n
+<section class="slide center final">
+  <div class="kicker">EL FINAL · PARA PAYOO</div>
+  <h1>¡FELIZ CUMPLEAÑOS!</h1>
+  <p>Gracias por tu amistad. Que este nuevo capítulo venga cargado de buenos momentos. ¡Pásala increíble, Payoo!</p>
+  <figure class="photo-card">
+    <img src="foto-10.jpg" alt="Fotografía 10 para Payoo"
+      onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+    <div class="photo-placeholder" hidden>COLOCA AQUÍ<br>FOTO 10</div>
+    <figcaption>Cierre</figcaption>
+  </figure>
+  <div class="hint">VOLVER A VER DESDE EL INICIO ↻</div>
+</section>
+</main>
+<script>
+const slides=[...document.querySelectorAll('.slide')];
+const progress=document.getElementById('progress');
+let current=0;
+slides.forEach(()=>{const s=document.createElement('span');s.innerHTML='<b></b>';progress.appendChild(s)});
+function show(index){
+ current=Math.max(0,Math.min(index,slides.length-1));
+ slides.forEach((slide,i)=>slide.classList.toggle('active',i===current));
+ [...progress.children].forEach((bar,i)=>bar.firstElementChild.style.width=i<=current?'100%':'0%');
+}
+function next(){if(current<slides.length-1)show(current+1);else show(0)}
+document.getElementById('app').addEventListener('click',e=>{
+ if(e.target.closest('a,button'))return;
+ next();
+});
+document.addEventListener('keydown',e=>{if(['ArrowRight',' ','Enter'].includes(e.key)){e.preventDefault();next()}});
+let startX=0;
+document.addEventListener('touchstart',e=>{startX=e.changedTouches[0].screenX},{passive:true});
+document.addEventListener('touchend',e=>{if(e.changedTouches[0].screenX-startX < -60)next()},{passive:true});
+</script>
+</body>
+</html>

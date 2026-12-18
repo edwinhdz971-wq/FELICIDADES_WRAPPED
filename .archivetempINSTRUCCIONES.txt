@@ -1,0 +1,28 @@
+FELIZ CUMPLEAÑOS, PAYOO — PROYECTO PERSONALIZABLE
+
+CONTENIDO
+- index.html: página interactiva con 10 pantallas, navegación por toque y diseño adaptable a móvil.
+- foto-01.jpg hasta foto-10.jpg: nombres que debes usar para tus 10 fotografías.
+
+CÓMO AÑADIR TUS FOTOGRAFÍAS
+1. Elige 10 fotos que tengas permiso de compartir.
+2. Renómbralas exactamente: foto-01.jpg, foto-02.jpg, ... foto-10.jpg.
+3. Si son PNG, puedes convertirlas a JPG o cambiar la extensión en el código (busca foto-01.jpg, etc.).
+4. Coloca las 10 fotos en la misma carpeta que index.html.
+5. Abre index.html en Chrome para probarlo. Si las fotos no aparecen, revisa que los nombres coincidan exactamente.
+
+DURACIÓN APROXIMADA: 2 MINUTOS
+Hay 10 pantallas. El avance es manual: la persona toca para pasar cuando termina de leer.
+Para acercarse a 2 minutos, deja aproximadamente 12 segundos por pantalla. No hay temporizador que fuerce el avance.
+
+PUBLICAR GRATIS CON GITHUB PAGES
+1. Crea una cuenta en https://github.com/
+2. Crea un repositorio PUBLIC, por ejemplo payoo-cumpleanos.
+3. Sube index.html y las 10 fotos a la raíz del repositorio.
+4. Abre Settings > Pages.
+5. En Build and deployment, elige Deploy from a branch.
+6. Selecciona Branch: main y Folder: /(root), y guarda.
+7. Espera unos minutos. GitHub mostrará el enlace público en Settings > Pages.
+
+PRIVACIDAD
+El repositorio público y la página pueden ser vistos por otras personas. No incluyas datos privados ni imágenes que no tengas permiso para publicar.
